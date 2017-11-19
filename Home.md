@@ -1,4 +1,4 @@
-## Fakebook: REinvent yourself!
+## Fakebook: RE-invent yourself!
 
 [Live demo]()
 
