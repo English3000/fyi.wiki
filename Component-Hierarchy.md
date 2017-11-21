@@ -34,6 +34,7 @@
             > Comment
 
         > likes
+
         > __COMPONENT:__ comment form
           * profile pic
           * input box (press Enter to submit)
