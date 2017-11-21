@@ -23,6 +23,18 @@ attribute         | datatype | settings
 * `[:friend_id, :user_id], unique: true`
 
 
+## `friend requests`
+attribute         | datatype | settings
+-|-|-
+`id`              | integer  | not null, primary key
+`user_id`         | integer  | not null, foreign key, indexed
+`requested_id`    | integer  | not null, foreign key, indexed
+`created_at`      | datetime | not null
+`updated_at`      | datetime | not null
+
+* `[:friend_id, :user_id], unique: true`
+
+
 ## `posts`
 attribute         | datatype | settings
 -|-|-
