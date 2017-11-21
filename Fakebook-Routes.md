@@ -1,17 +1,15 @@
 ## Frontend
 
 * `/` - sign in & sign up forms (clicking either form's button triggers corresp. AJAX req.)
-* `/api/posts` - feed
-* `/api/users/:userId` - profile
+* `/posts` - feed
+* `/users/:userId` - profile
 
 
 ## AJAX
 
 ### `users`
-* `GET /api/session` - for `/gate`
 * `POST /api/session` - sign in
 * `POST /api/users` - sign up
-* `DELETE /users/:id` - sign out
 * `GET /api/users/:id` - for profile
 
 ### `posts`
@@ -20,14 +18,18 @@
 * `PATCH /api/posts/:id` - update post
 * `DELETE /api/posts/:id`
 
-### `friends`
-* `POST /api/friends` - to friend
-* `DELETE /api/friends` - to unfriend
+### `friendships`
+* `POST /api/friendships` - to accept friend request
+* `DELETE /api/friendships` - to unfriend
+
+### `friend_requests`
+* `POST /api/friend_requests` - to friend
+* `DELETE /api/friend_requests` - to reject friend request
 
 ### `comments`
 * `GET /api/posts/:id/comments`
-* `PATCH /api/posts/:id/comments/:id` - update comment
-* `DELETE /api/posts/:id/comments/:id` - delete comment
+* `PATCH /api/comments/:id` - update comment
+* `DELETE /api/comments/:id` - delete comment
 
 
 ## Bonus
