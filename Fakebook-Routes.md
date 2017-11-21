@@ -27,7 +27,7 @@
 * `DELETE /api/friend_requests/:id` - to reject friend request
 
 ### `comments`
-* `GET /api/posts/:id/comments`
+* `GET /api/comments`
 * `PATCH /api/comments/:id` - update comment
 * `DELETE /api/comments/:id` - delete comment
 
