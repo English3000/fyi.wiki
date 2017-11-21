@@ -12,7 +12,9 @@
       * div (logo button)
       * nav
         > wall
+
         > newsfeed
+
         > friend requests icon (__COMPONENT:__ dropdown)
           * header
           * items
@@ -21,16 +23,20 @@
     > __COMPONENT:__ main/posts list
       * __COMPONENT:__ post form (on click => modal/dimmed background)
         > profile pic
+
         > textbox
+
         > Post button
 
       * __COMPONENT:__ post items
         > header
+
         > main
           * text
           * picture
           * footer
             > Like
+
             > Comment
 
         > likes
@@ -48,7 +54,9 @@
       * profile pic [different styling; aside]
       * div
         > Friends button row [on other users' walls]
+
         > username
+
         > tabs row (Timeline, Friends & #)
 
     > aside
