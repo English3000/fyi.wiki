@@ -52,12 +52,7 @@
     > __COMPONENT:__ top section
       * cover photo
       * profile pic [different styling; aside]
-      * div
-        > Friends button row [on other users' walls]
-
-        > username
-
-        > tabs row (Timeline, Friends & #)
+      * username (& Friend button [on other users' walls])
 
     > aside
       * __COMPONENT:__ Friends box
