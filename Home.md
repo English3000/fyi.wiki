@@ -13,7 +13,7 @@ Friending will have more to do with the backend (if one user hits the button, th
 [Live demo]()
 
 * [MVP List](mvp-list)
-* [Schema](schema)
+* [Database Schema](database-schema)
 * [Routes](routes)
 * [Sample State](sample-state)
 * [Component Hierarchy](component-hierarchy)
