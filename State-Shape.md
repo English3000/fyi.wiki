@@ -45,10 +45,7 @@
     login: ["Incorrect username/password combination"]
   },
   session: {
-    id: #,
-    current_user: '',
-    profile_pic: '.jpg',
-    session_token: ''
+    current_user: #
   }
 }
 
