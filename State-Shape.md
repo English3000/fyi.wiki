@@ -10,34 +10,40 @@
       }
     },
     friendships: {
-      1: {
-        id: 1,
-        user_id: #,
-        friend_id: #
-      }
+                   1: {
+                     id: 1,
+                     user_id: #,
+                     friend_id: #
+                   }, {...}
     },
-    posts: {
-      1: {
-        id: 1,
-        user_id: 1,
-        body: #,
-        // images: ['.jpg', '.gif'],
-        likes: #,
-        updated_at: //time
-      }
+    friend_requests: {
+                       1: {
+                         id: 1,
+                         user_id: #,
+                         friend_id: #
+                       }, {...}
     },
-    comments: {
-      1: {
-        id: 1,
-        user_id: #,
-        post_id: #,
-        comment_id: #,
-        body: #,
-        likes: #,
-        updated_at: //time
-      }
-    }
-  },
+    posts: [
+             {
+               id: 1,
+               user_id: 1,
+               body: #,
+               // images: ['.jpg', '.gif'],
+               likes: #,
+               updated_at: //time
+             }, {...}
+    ],
+    comments: [
+                {
+                  id: 1,
+                  user_id: #,
+                  post_id: #,
+                  comment_id: #,
+                  body: #,
+                  likes: #,
+                  updated_at: //time
+                }, {...}
+  ],
   ui: {
     loading: Boolean
   },
