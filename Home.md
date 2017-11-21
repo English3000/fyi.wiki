@@ -14,7 +14,7 @@ Friending will have more to do with the backend (if one user hits the button, th
 
 * [MVP List](mvp-list)
 * [Database Schema](database-schema)
-* [Routes](routes)
+* [Routes](fakebook-routes)
 * [Sample State](sample-state)
 * [Component Hierarchy](component-hierarchy)
 * [Wireframes](https://github.com/English3000/aA-HW/tree/master/W7D4)
