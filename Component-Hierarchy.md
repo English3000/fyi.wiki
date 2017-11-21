@@ -1,11 +1,9 @@
 > App
   * Session Page
-    > header (logo, login form) [display: flex; justify-content: space-between]
-      * __COMPONENT:__ login form (email, password, button)
+    > header (logo) [display: flex; justify-content: space-between]
+      * __COMPONENT:__ sign in/up form (button, email, password, button)
 
-    > main (product overview, signup form) [2 flexboxes]
-      * __COMPONENT:__ signup form
-
+    > main (product overview) [2 flexboxes]
 
   * Newsfeed/Posts Index
     > header
@@ -46,7 +44,6 @@
         > __COMPONENT:__ comment form
           * profile pic
           * input box (press Enter to submit)
-
 
   * Wall
     > header {same as newsfeed}
