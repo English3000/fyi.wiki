@@ -32,7 +32,7 @@ attribute         | datatype | settings
 `created_at`      | datetime | not null
 `updated_at`      | datetime | not null
 
-* `[:friend_id, :user_id], unique: true`
+* `[:requested_id, :user_id], unique: true`
 
 
 ## `posts`
