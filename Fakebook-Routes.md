@@ -19,8 +19,8 @@
 * `DELETE /api/posts/:id`
 
 ### `friendships`
-* `POST /api/friendships` - to accept friend request
-* `DELETE /api/friendships/:id` - to unfriend
+* `POST /api/friendships/:id` - to accept friend request
+* `DELETE /api/friendships` - to unfriend
 
 ### `friend_requests`
 * `POST /api/friend_requests` - to friend
