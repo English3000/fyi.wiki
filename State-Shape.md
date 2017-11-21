@@ -9,7 +9,7 @@
         profile_pic: ''
       }
     },
-    friends: {
+    friendships: {
       1: {
         id: 1,
         user_id: #,
@@ -22,7 +22,8 @@
         user_id: 1,
         body: #,
         // images: ['.jpg', '.gif'],
-        likes: #
+        likes: #,
+        updated_at: //time
       }
     },
     comments: {
@@ -32,7 +33,8 @@
         post_id: #,
         comment_id: #,
         body: #,
-        likes: #
+        likes: #,
+        updated_at: //time
       }
     }
   },
