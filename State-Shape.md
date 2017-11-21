@@ -23,8 +23,7 @@
         user_id: 1,
         body: #,
         // images: ['.jpg', '.gif'],
-        likes: #,
-        shares: #
+        likes: #
       }
     },
     comments: {
@@ -33,8 +32,7 @@
         user_id: #,
         post_id: #,
         body: #,
-        likes: #,
-        shares: #
+        likes: #
       }
     }
   },
