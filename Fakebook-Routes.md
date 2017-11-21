@@ -20,11 +20,11 @@
 
 ### `friendships`
 * `POST /api/friendships` - to accept friend request
-* `DELETE /api/friendships` - to unfriend
+* `DELETE /api/friendships/:id` - to unfriend
 
 ### `friend_requests`
 * `POST /api/friend_requests` - to friend
-* `DELETE /api/friend_requests` - to reject friend request
+* `DELETE /api/friend_requests/:id` - to reject friend request
 
 ### `comments`
 * `GET /api/posts/:id/comments`
