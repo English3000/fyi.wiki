@@ -43,7 +43,8 @@
                   likes: #,
                   updated_at: //time
                 }, {...}
-  ],
+    ]
+  },
   ui: {
     loading: Boolean
   },
