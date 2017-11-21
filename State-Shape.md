@@ -5,8 +5,7 @@
     users: {
       1: {
         id: 1,
-        first_name: '',
-        last_name: '',
+        username: '',
         profile_pic: ''
       }
     },
@@ -31,6 +30,7 @@
         id: 1,
         user_id: #,
         post_id: #,
+        comment_id: #,
         body: #,
         likes: #
       }
