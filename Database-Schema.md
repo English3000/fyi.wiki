@@ -65,8 +65,6 @@ attribute         | datatype | settings
 `user_id`         | integer  | not null, foreign key, indexed
 `post_id`         | integer  | foreign key, indexed
 `comment_id`      | integer  | foreign key, indexed
-`reply_id`        | integer  | foreign key, indexed
 
 * `[:post_id, :user_id], unique: true`
 * `[:comment_id, :user_id], unique: true`
-* `[:reply_id, :user_id], unique: true`
