@@ -6,8 +6,7 @@
     > main (product overview) [2 flexboxes]
 
   * Newsfeed/Posts Index
-    > header
-      * div (logo button)
+    > header (logo button)
       * nav
         > wall
 
