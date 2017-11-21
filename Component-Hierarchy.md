@@ -20,6 +20,8 @@
           * items
           * footer
 
+        > logout icon
+
     > __COMPONENT:__ main/posts list
       * __COMPONENT:__ post form (on click => modal/dimmed background)
         > profile pic
