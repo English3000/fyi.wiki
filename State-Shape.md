@@ -45,7 +45,7 @@
     login: ["Incorrect username/password combination"]
   },
   session: {
-    current_user: #
+    current_user: # //id
   }
 }
 
