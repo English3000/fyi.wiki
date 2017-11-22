@@ -28,11 +28,11 @@ attribute         | datatype | settings
 -|-|-
 `id`              | integer  | not null, primary key
 `user_id`         | integer  | not null, foreign key, indexed
-`requested_id`    | integer  | not null, foreign key, indexed
+`receiver_id`    | integer  | not null, foreign key, indexed
 `created_at`      | datetime | not null
 `updated_at`      | datetime | not null
 
-* `[:requested_id, :user_id], unique: true`
+* `[:receiver_id, :user_id], unique: true`
 
 
 ## `posts`
