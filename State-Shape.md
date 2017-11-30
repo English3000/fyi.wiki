@@ -6,50 +6,43 @@
       1: {
         id: 1,
         username: '',
-        profile_pic: ''
+        profile_pic: '',
+        cover_photo: '',
+        custom_link: '',
+        friend_ids: [#, #],
+        request_ids: []
+      },
+      2: {...}
+    },
+    content: {
+      posts: {
+        all_ids: [#, #, #],
+        by_id: {
+          1: {
+            id: 1,
+            user_id: #,
+            body: "...",
+            audience: "PUBLIC",
+            comment_ids: [#, #]
+          },
+          2: {...}
+        }
+      },
+      comments: {
+        1: {
+          id: 1,
+          post_id: #,
+          user_id: #,
+          body: "..."
+        }
       }
-    },
-    friendships: {
-                   1: {
-                     id: 1,
-                     user_id: #,
-                     friend_id: #
-                   }, {...}
-    },
-    friend_requests: {
-                       1: {
-                         id: 1,
-                         user_id: #,
-                         friend_id: #
-                       }, {...}
-    },
-    posts: [
-             {
-               id: 1,
-               user_id: 1,
-               body: #,
-               // images: ['.jpg', '.gif'],
-               likes: #,
-               updated_at: //time
-             }, {...}
-    ],
-    comments: [
-                {
-                  id: 1,
-                  user_id: #,
-                  post_id: #,
-                  comment_id: #,
-                  body: #,
-                  likes: #,
-                  updated_at: //time
-                }, {...}
-    ]
+    }
   },
   ui: {
     loading: Boolean
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    session: ["Body can't be blank"]
   },
   session: {
     current_user: # //userId
