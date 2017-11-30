@@ -15,20 +15,17 @@
 ### `posts`
 * `GET /api/posts`
 * `POST /api/posts` - create (or share?) post
-* `PATCH /api/posts/:id` - update post
+* (`PATCH /api/posts/:id` - update post)
 * `DELETE /api/posts/:id`
 
 ### `friendships`
-* `POST /api/friendships/:id` - to accept friend request
-* `DELETE /api/friendships` - to unfriend
-
-### `friend_requests`
-* `POST /api/friend_requests` - to friend
-* `DELETE /api/friend_requests/:id` - to reject friend request
+* `POST /api/friendships/` - to make friend request
+* `PATCH /api/friendships/` - to accept friend request
+* `DELETE /api/friendships` - to unfriend/reject friend request
 
 ### `comments`
 * `GET /api/comments`
-* `PATCH /api/comments/:id` - update comment
+* (`PATCH /api/comments/:id` - update comment)
 * `DELETE /api/comments/:id` - delete comment
 
 
