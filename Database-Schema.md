@@ -5,6 +5,7 @@ attribute         | datatype | settings
 `username`        | string   | not null, unique, indexed
 `profile_pic`     | string   |
 `cover_photo`     | string   |
+`custom_link`     | string   |
 `password_digest` | string   | not null
 `session_token`   | string   | not null, unique, indexed
 `created_at`      | datetime | not null
@@ -23,25 +24,13 @@ attribute         | datatype | settings
 * `[:friend_id, :user_id], unique: true`
 
 
-## `friend requests`
-attribute         | datatype | settings
--|-|-
-`id`              | integer  | not null, primary key
-`user_id`         | integer  | not null, foreign key, indexed
-`receiver_id`    | integer  | not null, foreign key, indexed
-`created_at`      | datetime | not null
-`updated_at`      | datetime | not null
-
-* `[:receiver_id, :user_id], unique: true`
-
-
 ## `posts`
 attribute         | datatype | settings
 -|-|-
 `id`              | integer  | not null, primary key
 `user_id`         | integer  | not null, foreign key, indexed
 `body`            | text     | not null
-`image_url`       | string   |
+`audience`        | string   | not null
 `created_at`      | datetime | not null
 `updated_at`      | datetime | not null
 
