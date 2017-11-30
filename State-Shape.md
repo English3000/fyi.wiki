@@ -38,9 +38,9 @@
       }
     }
   },
-  ui: {
+  /* ui: {
     loading: Boolean
-  },
+  }, */
   errors: {
     session: ["Body can't be blank"]
   },
