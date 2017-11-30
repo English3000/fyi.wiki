@@ -1,58 +1,57 @@
 > App
-  * Session Page
+  * Gateway Page
     > header (logo) [display: flex; justify-content: space-between]
-      * __COMPONENT:__ sign in/up form (button, email, password, button)
+      * __COMPONENT:__ Gateway Form (button, email, password, button)
 
-    > main (product overview) [2 flexboxes]
+    > main (product overview) [2 flexboxes]; Demo Button __COMPONENT__
 
-  * Newsfeed/Posts Index
+  * Newsfeed/Posts Index Page
     > header (logo button)
       * nav
-        > wall
+        > profile pic + current user's name (links to their User Show Page)
 
-        > newsfeed
+        > home (links to this page)
 
-        > friend requests icon (__COMPONENT:__ dropdown)
-          * header
-          * items
-          * footer
+        > friend requests icon (dropdown) + # of outstanding friend requests
+          * list of Friend Request Items __COMPONENT__
 
         > logout icon
 
-    > __COMPONENT:__ main/posts list
-      * __COMPONENT:__ post form (on click => modal/dimmed background)
+    > __COMPONENT:__ main/Posts Index
+      * __COMPONENT:__ Post Form
         > profile pic
 
         > textbox
 
+        > privacy settings
+
         > Post button
 
-      * __COMPONENT:__ post items
+      * __COMPONENT:__ Post Index Items
         > header
 
         > main
-          * text
-          * picture
-          * footer
-            > Like
+          * profile pic + poster's name
+          * body
+          * delete button (on hover)
+            > like button + # of likes
 
-            > Comment
+            > __COMPONENT:__ Comments
 
-        > likes
-
-        > __COMPONENT:__ comment form
-          * profile pic
-          * input box (press Enter to submit)
+            > __COMPONENT:__ Comment Form
+              * profile pic
+              * input box
+              * post button
 
   * Wall
     > header {same as newsfeed}
 
-    > __COMPONENT:__ top section
-      * cover photo
-      * profile pic [different styling; aside]
-      * username (& Friend button [on other users' walls])
+    > __COMPONENT:__ User Profile
+      * cover photo (click to upload new photo)
+      * profile pic (click to upload new photo)
+      * username (& Friend button/# of friends [for current user])
 
     > aside
       * __COMPONENT:__ Friends box
 
-    > main {same as newsfeed; user's posts & friends who posted to wall}
+    > main {same as newsfeed, except only current user's posts}
