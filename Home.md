@@ -1,14 +1,4 @@
-## Fakebook: RE-invent yourself!
-
-### Order of Implementation
-
-From now through my first day (tu-21-Nov), I will do Redux & database setup in my spare time. Also, on my first day, as instructed, I will sort through hosting on Heroku.
-
-From there, I will create components & styling for the sign in page, setup the backend (controllers, etc.), and get everything working.
-
-I will iterate through this process for the profile & newsfeed pages.
-
-Friending will have more to do with the backend (if one user hits the button, the other has to confirm for the connection to be made; how will I track pending requests?).
+## For Your Information...
 
 [Live demo](https://fy-io.herokuapp.com/#/)
 
