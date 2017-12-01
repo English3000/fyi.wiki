@@ -10,7 +10,7 @@ I will iterate through this process for the profile & newsfeed pages.
 
 Friending will have more to do with the backend (if one user hits the button, the other has to confirm for the connection to be made; how will I track pending requests?).
 
-[Live demo](https://fakebook-fullstack.herokuapp.com/#/)
+[Live demo](https://fy-io.herokuapp.com/#/)
 
 * [MVP List](mvp-list)
 * [Database Schema](database-schema)
